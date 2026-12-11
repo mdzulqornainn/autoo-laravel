@@ -1,0 +1,86 @@
+/* Font Outfit & ikon Material Symbols sesuai design system AutoOto */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    /* Sembunyikan elemen Alpine sebelum Alpine siap */
+    [x-cloak] {
+        display: none !important;
+    }
+
+    body {
+        @apply bg-background text-on-background font-body;
+    }
+}
+
+@layer components {
+    /* Ikon garis tipis (wght 300) seperti di desain Stitch */
+    .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+        font-variation-settings: 'FILL' 0, 'wght' 300;
+    }
+
+    /* Kartu putih tanpa border dengan bayangan lembut */
+    .card {
+        @apply bg-surface rounded-xl shadow-card;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-label-lg text-on-primary transition duration-state-change ease-state-change hover:opacity-90 active:scale-95;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-full border border-outline bg-surface px-6 py-3 text-label-lg text-ink transition duration-state-change ease-state-change hover:bg-background;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-status-overdue px-6 py-3 text-label-lg text-white transition duration-state-change ease-state-change hover:opacity-90;
+    }
+
+    .form-input {
+        @apply w-full rounded-md border-outline bg-surface text-body-md text-ink focus:border-primary focus:ring-primary;
+    }
+
+    .form-label {
+        @apply mb-1 block text-label-lg text-ink;
+    }
+
+    /* Tabel data (kartu putih, header label kapital abu-abu) */
+    .th {
+        @apply px-3 py-4 text-left font-label text-label-md uppercase tracking-wider text-muted first:pl-6 last:pr-6;
+    }
+
+    .td {
+        @apply px-3 py-4 font-body text-body-sm text-ink first:pl-6 last:pr-6;
+    }
+
+    /* Input & select ringkas untuk toolbar filter */
+    .input-sm {
+        @apply rounded-md border border-outline bg-background px-3 py-2.5 font-body text-body-sm text-ink focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+    }
+
+    /* Tombol ikon bulat (edit / hapus) */
+    .btn-icon {
+        @apply inline-flex h-8 w-8 items-center justify-center rounded-full hover:opacity-80;
+    }
+
+    /* Chip filter */
+    .chip {
+        @apply rounded-full bg-background px-3.5 py-1.5 font-label text-label-md text-muted hover:text-ink;
+    }
+
+    .chip-active {
+        @apply rounded-full bg-primary px-3.5 py-1.5 font-label text-label-md text-on-primary;
+    }
+}

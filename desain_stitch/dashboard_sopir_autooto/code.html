@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Sopir — AutoOto</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5b4fe9',
+        'on-primary': '#ffffff',
+        'primary-tint': '#eeecfd',
+        'on-primary-tint': '#3824c8',
+        'background': '#fafafa',
+        'on-background': '#1f1f1f',
+        'surface': '#ffffff',
+        'on-surface': '#1f1f1f',
+        'ink': '#1f1f1f',
+        'on-ink': '#ffffff',
+        'muted': '#5f5e5e',
+        'outline': '#e5e2e1',
+        'status-overdue': '#dc2626',
+        'status-overdue-bg': '#fee2e2',
+        'on-status-overdue-bg': '#991b1b',
+        'status-soon': '#b45309',
+        'status-soon-bg': '#fef3c7',
+        'on-status-soon-bg': '#92400e',
+        'status-safe': '#16a34a',
+        'status-safe-bg': '#dcfce7',
+        'on-status-safe-bg': '#166534',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'step': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'brand': ['"Outfit"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg-light': ['80px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '200' }],
+        'display-lg-light-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '200' }],
+        'display-lg-bold': ['80px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '800' }],
+        'display-lg-bold-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md-light': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '200' }],
+        'display-md-light-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '200' }],
+        'display-md-bold': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-md-bold-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'step-number': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '200' }],
+        'step-number-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '200' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-pill': ['11px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'brand-wordmark': ['18px', { lineHeight: '20px', letterSpacing: '2.5px', fontWeight: '800' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Navbar -->
+  <header class="bg-surface border-b border-outline sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-page-margin h-20 grid grid-cols-[1fr_auto_1fr] items-center gap-6">
+      <!-- Left: Wordmark + Lavender Pill "Sopir" -->
+      <div class="flex items-center gap-3">
+        <a href="../landing/LandingPage.html" class="font-brand text-brand-wordmark text-ink uppercase" data-design-text-token="brand-wordmark">
+          AUTOOTO
+        </a>
+        <span class="inline-flex items-center rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">
+          Sopir
+        </span>
+      </div>
+
+      <!-- Center: Small line-drawn car logo -->
+      <div class="flex items-center justify-center">
+        <a href="../landing/LandingPage.html" aria-label="AutoOto Beranda" class="inline-flex items-center justify-center text-ink">
+          <svg width="36" height="20" viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M5 13.5H3C2.17157 13.5 1.5 12.8284 1.5 12V10.5C1.5 9.39543 2.39543 8.5 3.5 8.5H6.5L10.2 3.8C10.7689 3.07855 11.6368 2.65 12.5556 2.65H22.8C23.8165 2.65 24.7654 3.16049 25.3257 4.00881L28.3 8.5H32.5C33.6046 8.5 34.5 9.39543 34.5 10.5V12C34.5 12.8284 33.8284 13.5 33 13.5H31" stroke="#1f1f1f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M12.5 13.5H23.5" stroke="#1f1f1f" stroke-width="1.5" stroke-linecap="round"></path>
+            <circle cx="8.75" cy="14.25" r="2.75" stroke="#1f1f1f" stroke-width="1.5"></circle>
+            <circle cx="27.25" cy="14.25" r="2.75" stroke="#1f1f1f" stroke-width="1.5"></circle>
+            <path d="M10.5 8.5H24.5" stroke="#1f1f1f" stroke-width="1.25" stroke-linecap="round"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Right: Navigation + Avatar + Keluar -->
+      <nav class="flex items-center justify-end gap-6" aria-label="Navigasi sopir">
+        <a href="#" class="font-label text-label-lg text-ink border-b-2 border-primary pb-1 shrink-0" data-design-text-token="label-lg">
+          Beranda
+        </a>
+        <a href="#kendaraan-saya" class="font-label text-label-lg text-muted hover:text-ink transition-colors duration-state-change ease-state-change pb-1 border-b-2 border-transparent shrink-0" data-design-text-token="label-lg">
+          Kendaraan Saya
+        </a>
+        <a href="#riwayat-servis" class="font-label text-label-lg text-muted hover:text-ink transition-colors duration-state-change ease-state-change pb-1 border-b-2 border-transparent shrink-0" data-design-text-token="label-lg">
+          Riwayat
+        </a>
+        <div class="flex items-center gap-3 pl-2 shrink-0">
+          <span class="w-9 h-9 rounded-full bg-ink text-on-ink inline-flex items-center justify-center font-label text-label-md" data-design-text-token="label-md" aria-label="Budi Santoso">
+            BS
+          </span>
+          <a href="../login/Login.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full bg-transparent text-ink border-[1.5px] border-ink px-5 py-2 transition-colors duration-state-change ease-state-change hover:bg-ink hover:text-on-ink">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Keluar</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Top Split -->
+    <section class="max-w-[1280px] mx-auto px-page-margin py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Left: Greeting -->
+        <div class="lg:col-span-6 flex flex-col items-start gap-6">
+          <span data-component-id="badge-pill" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-ink text-on-ink px-4 py-1.5 uppercase">
+            <span data-design-text-token="label-pill" class="font-label text-label-pill">SABTU, 05 DES 2026</span>
+          </span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="flex flex-col text-ink">
+            <span data-design-text-token="display-lg-light" class="font-display text-display-lg-light-mobile lg:text-display-lg-light">Halo,</span>
+            <span data-design-text-token="display-lg-bold" class="font-display text-display-lg-bold-mobile lg:text-display-lg-bold uppercase">BUDI SANTOSO</span>
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted max-w-prose text-pretty">
+            Kamu bertanggung jawab atas 2 kendaraan. Ada 1 kendaraan yang perlu diservis minggu ini.
+          </p>
+        </div>
+
+        <!-- Right: Black Card "SERVIS TERDEKAT" -->
+        <div class="lg:col-span-6">
+          <article class="bg-ink text-on-ink rounded-xl p-8 lg:p-10 shadow-[0_18px_48px_-12px_rgba(31,31,31,0.18)] flex flex-col gap-6">
+            <div class="flex items-center justify-between gap-4">
+              <span data-design-text-token="label-pill" class="font-label text-label-pill uppercase tracking-widest text-outline">
+                SERVIS TERDEKAT
+              </span>
+              <div class="w-10 h-10 rounded-md bg-primary/20 text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications_active</span>
+              </div>
+            </div>
+
+            <div class="flex items-baseline gap-3">
+              <span data-design-text-token="display-lg-bold" class="font-display text-display-lg-bold-mobile lg:text-display-lg-bold text-on-ink tabular-nums">2</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-outline">hari lagi</span>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-ink">
+                Servis Berkala · BE 1180 ZY · Honda Brio
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-outline">
+                Senin, 07 Des 2026 · Honda Lampung
+              </p>
+            </div>
+
+            <div class="pt-1">
+              <a href="../tambah-servis/TambahServis.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-7 py-3.5 transition-opacity duration-state-change ease-state-change hover:opacity-90">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Catat Servis Selesai</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section: Kendaraan Saya -->
+    <section id="kendaraan-saya" class="max-w-[1280px] mx-auto px-page-margin pb-section flex flex-col gap-8">
+      <h2 class="flex flex-col text-ink">
+        <span data-design-text-token="display-md-light" class="font-display text-display-md-light-mobile lg:text-display-md-light">Kendaraan</span>
+        <span data-design-text-token="display-md-bold" class="font-display text-display-md-bold-mobile lg:text-display-md-bold uppercase">SAYA</span>
+      </h2>
+
+      <!-- 2 White Vehicle Cards Side by Side -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+
+        <!-- Card 1: BE 1180 ZY Honda Brio (Segera, 96% amber) -->
+        <article class="bg-surface text-on-surface rounded-xl p-7 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-6 h-full">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink tabular-nums">BE 1180 ZY</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted">Honda Brio · Mobil</p>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-status-soon-bg text-on-status-soon-bg px-3.5 py-1 font-label text-label-md" data-design-text-token="label-md">
+              Segera
+            </span>
+          </div>
+
+          <!-- 3 Small Gray Stat Boxes -->
+          <div class="grid grid-cols-3 gap-3">
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">KM Terakhir</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">42.150</span>
+            </div>
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Servis Terakhir</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">10 Jun</span>
+            </div>
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Berikutnya</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">07 Des</span>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="flex flex-col gap-2 mt-auto">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Menuju servis berikutnya</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-status-soon-bg tabular-nums">2 hari lagi</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-status-soon-bg overflow-hidden">
+              <div class="h-full rounded-full bg-status-soon w-[96%]"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: BE 9012 HN Toyota Avanza (Aman, 35% green) -->
+        <article class="bg-surface text-on-surface rounded-xl p-7 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-6 h-full">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink tabular-nums">BE 9012 HN</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted">Toyota Avanza · Mobil</p>
+            </div>
+            <span class="inline-flex items-center rounded-full bg-status-safe-bg text-on-status-safe-bg px-3.5 py-1 font-label text-label-md" data-design-text-token="label-md">
+              Aman
+            </span>
+          </div>
+
+          <!-- 3 Small Gray Stat Boxes -->
+          <div class="grid grid-cols-3 gap-3">
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">KM Terakhir</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">61.900</span>
+            </div>
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Servis Terakhir</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">05 Okt</span>
+            </div>
+            <div class="bg-background rounded-md p-3.5 flex flex-col gap-1">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Berikutnya</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">03 Apr</span>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="flex flex-col gap-2 mt-auto">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-muted">Menuju servis berikutnya</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-status-safe-bg tabular-nums">119 hari lagi</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-status-safe-bg overflow-hidden">
+              <div class="h-full rounded-full bg-status-safe w-[35%]"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section: Riwayat Servis -->
+    <section id="riwayat-servis" class="max-w-[1280px] mx-auto px-page-margin pb-section flex flex-col gap-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <h2 class="flex flex-col text-ink">
+          <span data-design-text-token="display-md-light" class="font-display text-display-md-light-mobile lg:text-display-md-light">Riwayat</span>
+          <span data-design-text-token="display-md-bold" class="font-display text-display-md-bold-mobile lg:text-display-md-bold uppercase">SERVIS</span>
+        </h2>
+
+        <p data-design-text-token="title-md" class="font-title text-title-md text-ink tabular-nums">
+          Total biaya: Rp 1.625.000
+        </p>
+      </div>
+
+      <!-- White Rounded Table -->
+      <div class="bg-surface rounded-xl shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-outline">
+              <th class="py-4 pl-6 pr-3 font-label text-label-md text-muted uppercase tracking-wider" data-design-text-token="label-md">TANGGAL</th>
+              <th class="py-4 px-3 font-label text-label-md text-muted uppercase tracking-wider" data-design-text-token="label-md">PLAT</th>
+              <th class="py-4 px-3 font-label text-label-md text-muted uppercase tracking-wider" data-design-text-token="label-md">JENIS SERVIS</th>
+              <th class="py-4 px-3 font-label text-label-md text-muted uppercase tracking-wider text-right" data-design-text-token="label-md">KM</th>
+              <th class="py-4 px-3 font-label text-label-md text-muted uppercase tracking-wider" data-design-text-token="label-md">BENGKEL</th>
+              <th class="py-4 pl-3 pr-6 font-label text-label-md text-muted uppercase tracking-wider text-right" data-design-text-token="label-md">BIAYA</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-outline">
+            <tr>
+              <td class="py-4 pl-6 pr-3 font-body text-body-sm text-muted tabular-nums" data-design-text-token="body-sm">2026-10-05</td>
+              <td class="py-4 px-3 font-label text-label-md text-ink tabular-nums" data-design-text-token="label-md">BE 9012 HN</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink" data-design-text-token="body-sm">Tune Up &amp; Spooring</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink text-right tabular-nums" data-design-text-token="body-sm">61.900</td>
+              <td class="py-4 px-3 font-body text-body-sm text-muted" data-design-text-token="body-sm">Auto2000 Lampung</td>
+              <td class="py-4 pl-3 pr-6 font-label text-label-md text-ink text-right tabular-nums" data-design-text-token="label-md">Rp 425.000</td>
+            </tr>
+            <tr>
+              <td class="py-4 pl-6 pr-3 font-body text-body-sm text-muted tabular-nums" data-design-text-token="body-sm">2026-06-10</td>
+              <td class="py-4 px-3 font-label text-label-md text-ink tabular-nums" data-design-text-token="label-md">BE 1180 ZY</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink" data-design-text-token="body-sm">Servis Berkala</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink text-right tabular-nums" data-design-text-token="body-sm">42.150</td>
+              <td class="py-4 px-3 font-body text-body-sm text-muted" data-design-text-token="body-sm">Honda Lampung</td>
+              <td class="py-4 pl-3 pr-6 font-label text-label-md text-ink text-right tabular-nums" data-design-text-token="label-md">Rp 850.000</td>
+            </tr>
+            <tr>
+              <td class="py-4 pl-6 pr-3 font-body text-body-sm text-muted tabular-nums" data-design-text-token="body-sm">2026-04-18</td>
+              <td class="py-4 px-3 font-label text-label-md text-ink tabular-nums" data-design-text-token="label-md">BE 9012 HN</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink" data-design-text-token="body-sm">Ganti Oli Mesin</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink text-right tabular-nums" data-design-text-token="body-sm">56.200</td>
+              <td class="py-4 px-3 font-body text-body-sm text-muted" data-design-text-token="body-sm">Bengkel Jaya Motor</td>
+              <td class="py-4 pl-3 pr-6 font-label text-label-md text-ink text-right tabular-nums" data-design-text-token="label-md">Rp 210.000</td>
+            </tr>
+            <tr>
+              <td class="py-4 pl-6 pr-3 font-body text-body-sm text-muted tabular-nums" data-design-text-token="body-sm">2026-02-14</td>
+              <td class="py-4 px-3 font-label text-label-md text-ink tabular-nums" data-design-text-token="label-md">BE 1180 ZY</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink" data-design-text-token="body-sm">Ganti Kampas Rem</td>
+              <td class="py-4 px-3 font-body text-body-sm text-ink text-right tabular-nums" data-design-text-token="body-sm">38.400</td>
+              <td class="py-4 px-3 font-body text-body-sm text-muted" data-design-text-token="body-sm">Honda Lampung</td>
+              <td class="py-4 pl-3 pr-6 font-label text-label-md text-ink text-right tabular-nums" data-design-text-token="label-md">Rp 140.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-outline bg-surface py-8">
+    <div class="max-w-[1280px] mx-auto px-page-margin flex items-center justify-center text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted">
+        AutoOto · UAS Pemrograman Terstruktur · Muhammad Dzulqornain (2517052047) – Kelas B
+      </p>
+    </div>
+  </footer>
+
+
+
+</body></html>

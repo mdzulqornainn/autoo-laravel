@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang — AutoOto</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5b4fe9',
+        'on-primary': '#ffffff',
+        'primary-tint': '#eeecfd',
+        'on-primary-tint': '#3824c8',
+        'background': '#fafafa',
+        'on-background': '#1f1f1f',
+        'surface': '#ffffff',
+        'on-surface': '#1f1f1f',
+        'ink': '#1f1f1f',
+        'on-ink': '#ffffff',
+        'muted': '#5f5e5e',
+        'outline': '#e5e2e1',
+        'status-overdue': '#dc2626',
+        'status-overdue-bg': '#fee2e2',
+        'on-status-overdue-bg': '#991b1b',
+        'status-soon': '#b45309',
+        'status-soon-bg': '#fef3c7',
+        'on-status-soon-bg': '#92400e',
+        'status-safe': '#16a34a',
+        'status-safe-bg': '#dcfce7',
+        'on-status-safe-bg': '#166534',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'step': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'brand': ['"Outfit"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg-light': ['80px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '200' }],
+        'display-lg-light-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '200' }],
+        'display-lg-bold': ['80px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '800' }],
+        'display-lg-bold-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md-light': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '200' }],
+        'display-md-light-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '200' }],
+        'display-md-bold': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-md-bold-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'step-number': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '200' }],
+        'step-number-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '200' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-pill': ['11px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'brand-wordmark': ['18px', { lineHeight: '20px', letterSpacing: '2.5px', fontWeight: '800' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Navbar (Shell Parity with Dashboard) -->
+  <header class="bg-surface border-b border-outline sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-page-margin h-20 grid grid-cols-3 items-center">
+      <div class="flex items-center gap-6">
+        <a href="../landing/LandingPage.html" class="font-brand text-brand-wordmark text-ink uppercase" data-design-text-token="brand-wordmark">
+          AUTOOTO
+        </a>
+        <a href="#bengkel" class="hidden sm:inline-flex items-center gap-1.5 font-label text-label-md text-muted hover:text-ink transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Bengkel Partner</span>
+        </a>
+      </div>
+
+      <div class="flex items-center justify-center">
+        <a href="../landing/LandingPage.html" aria-label="AutoOto Beranda" class="inline-flex items-center justify-center text-ink">
+          <svg width="36" height="20" viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M5 13.5H3C2.17157 13.5 1.5 12.8284 1.5 12V10.5C1.5 9.39543 2.39543 8.5 3.5 8.5H6.5L10.2 3.8C10.7689 3.07855 11.6368 2.65 12.5556 2.65H22.8C23.8165 2.65 24.7654 3.16049 25.3257 4.00881L28.3 8.5H32.5C33.6046 8.5 34.5 9.39543 34.5 10.5V12C34.5 12.8284 33.8284 13.5 33 13.5H31" stroke="#1f1f1f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M12.5 13.5H23.5" stroke="#1f1f1f" stroke-width="1.5" stroke-linecap="round"></path>
+            <circle cx="8.75" cy="14.25" r="2.75" stroke="#1f1f1f" stroke-width="1.5"></circle>
+            <circle cx="27.25" cy="14.25" r="2.75" stroke="#1f1f1f" stroke-width="1.5"></circle>
+            <path d="M10.5 8.5H24.5" stroke="#1f1f1f" stroke-width="1.25" stroke-linecap="round"></path>
+          </svg>
+        </a>
+      </div>
+
+      <nav class="flex items-center justify-end gap-7" aria-label="Navigasi dashboard">
+        <a href="../dashboard/Dashboard.html" class="font-label text-label-lg text-muted hover:text-ink transition-colors duration-state-change ease-state-change pb-1 border-b-2 border-transparent" data-design-text-token="label-lg">
+          Dashboard
+        </a>
+        <a href="../tambah-servis/TambahServis.html" class="font-label text-label-lg text-muted hover:text-ink transition-colors duration-state-change ease-state-change pb-1 border-b-2 border-transparent" data-design-text-token="label-lg">
+          Tambah Servis
+        </a>
+        <a href="../pengingat/Pengingat.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-muted hover:text-ink transition-colors duration-state-change ease-state-change pb-1 border-b-2 border-transparent">
+          <span data-design-text-token="label-lg">Pengingat</span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-status-overdue text-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">7</span>
+        </a>
+        <a href="#" class="font-label text-label-lg text-ink border-b-2 border-primary pb-1" data-design-text-token="label-lg">
+          Tentang
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Top Split: Tentang AutoOto + Black Identity Card -->
+    <section class="max-w-[1280px] mx-auto px-page-margin py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left -->
+        <div class="lg:col-span-6 flex flex-col items-start gap-6">
+          <span data-component-id="badge-pill" data-component-type="badge" data-component-variant="status" class="inline-flex items-center rounded-full bg-ink text-on-ink px-4 py-1.5 uppercase">
+            <span data-design-text-token="label-pill" class="font-label text-label-pill">TENTANG APLIKASI</span>
+          </span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="flex flex-col text-ink">
+            <span data-design-text-token="display-lg-light" class="font-display text-display-lg-light-mobile lg:text-display-lg-light">Tentang</span>
+            <span data-design-text-token="display-lg-bold" class="font-display text-display-lg-bold-mobile lg:text-display-lg-bold uppercase">AUTOOTO</span>
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted max-w-prose text-pretty">
+            AutoOto adalah aplikasi pengingat servis kendaraan berbasis web untuk mencatat riwayat perawatan motor dan mobil, menghitung jadwal jatuh tempo otomatis, serta memantau biaya bengkel secara terstruktur.
+          </p>
+        </div>
+
+        <!-- Right: Black Identity Card -->
+        <div class="lg:col-span-6">
+          <article class="bg-ink text-on-ink rounded-xl p-8 lg:p-10 shadow-[0_18px_48px_-12px_rgba(31,31,31,0.18)] flex flex-col gap-6">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-pill" class="font-label text-label-pill uppercase tracking-widest text-outline">
+                DIBUAT OLEH
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-ink">
+                Muhammad Dzulqornain
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-6 pt-4 border-t border-on-ink/15">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">NPM</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-ink tabular-nums">2517052047</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Kelas</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-ink">Kelas B</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Program Studi</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-ink">S1 Sistem Informasi</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Mata Kuliah</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-ink">Pemrograman Terstruktur (SIF625204)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Konsep yang Diterapkan -->
+    <section class="max-w-[1280px] mx-auto px-page-margin pb-section flex flex-col gap-10">
+      <h2 class="flex flex-col text-ink">
+        <span data-design-text-token="display-md-light" class="font-display text-display-md-light-mobile lg:text-display-md-light">Konsep yang</span>
+        <span data-design-text-token="display-md-bold" class="font-display text-display-md-bold-mobile lg:text-display-md-bold uppercase">DITERAPKAN</span>
+      </h2>
+
+      <!-- 7 White Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- P2 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P2</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Function Lanjutan</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Parameter default dan nilai kembali terstruktur untuk kalkulasi interval serta status servis.
+          </p>
+        </article>
+
+        <!-- P3 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P3</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Modul &amp; Package</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Pemisahan logika pencarian, pengurutan, dan utilitas data ke dalam modul Python yang rapi.
+          </p>
+        </article>
+
+        <!-- P4 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P4</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">File Handling</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Penyimpanan dan pembacaan riwayat servis secara persisten menggunakan berkas CSV/JSON.
+          </p>
+        </article>
+
+        <!-- P5 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P5</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Error Handling &amp; Unit Test</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Penanganan galat defensif dan pengujian unit otomatis untuk menjaga keandalan validasi input.
+          </p>
+        </article>
+
+        <!-- P6 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P6</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Refactoring</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Penyederhanaan alur logika dan penghapusan duplikasi agar kode mudah dibaca serta dirawat.
+          </p>
+        </article>
+
+        <!-- P9 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P9</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Library</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Pemanfaatan Flask, Jinja2, datetime, dan time untuk antarmuka web serta pengukuran eksekusi.
+          </p>
+        </article>
+
+        <!-- P10 -->
+        <article class="bg-surface rounded-xl p-6 shadow-[0_12px_36px_-8px_rgba(31,31,31,0.07)] flex flex-col gap-3.5 h-full">
+          <span class="inline-flex items-center self-start rounded-full bg-primary-tint text-on-primary-tint px-3 py-1 font-label text-label-md" data-design-text-token="label-md">P10</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-ink">Searching &amp; Sorting</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-muted text-pretty">
+            Linear &amp; Binary Search serta 5 algoritma sorting (Merge, Bubble, Optimal, Selection, Insertion).
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (Shell Parity with Dashboard) -->
+  <footer class="border-t border-outline bg-surface py-8">
+    <div class="max-w-[1280px] mx-auto px-page-margin flex items-center justify-center text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-muted">
+        AutoOto · UAS Pemrograman Terstruktur · Muhammad Dzulqornain (2517052047) – Kelas B
+      </p>
+    </div>
+  </footer>
+
+
+
+</body></html>
