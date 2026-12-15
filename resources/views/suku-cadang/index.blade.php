@@ -1,6 +1,6 @@
 <x-app-layout title="Suku Cadang">
     <section class="mx-auto flex max-w-[1280px] flex-col gap-8 px-page-margin pb-section pt-6">
-        <x-page-header pill="Master data" light="Suku" bold="Cadang"
+        <x-page-header pill="Kelola data" light="Suku" bold="Cadang"
                        desc="Stok berkurang otomatis saat dipakai di transaksi servis (trigger) dan tidak pernah boleh negatif.">
             <a href="{{ route('suku-cadang.create') }}" class="btn-primary">+ Tambah Suku Cadang</a>
         </x-page-header>

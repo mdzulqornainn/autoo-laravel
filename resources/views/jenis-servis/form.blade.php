@@ -1,7 +1,7 @@
 @php($edit = $jenisServis->exists)
 <x-app-layout :title="$edit ? 'Edit Jenis Servis' : 'Tambah Jenis Servis'">
     <x-form-layout :action="$edit ? route('jenis-servis.update', $jenisServis) : route('jenis-servis.store')" :method="$edit ? 'PUT' : 'POST'"
-                   pill="Master data" :light="$edit ? 'Edit' : 'Tambah'" bold="Jenis Servis"
+                   pill="Kelola data" :light="$edit ? 'Edit' : 'Tambah'" bold="Jenis Servis"
                    desc="Nama jenis servis unik. Interval wajib lebih dari 0 hari dan biaya tidak boleh negatif (CHECK constraint)."
                    :back="route('jenis-servis.index')" back-label="Kembali ke Jenis Servis">
         <div class="flex flex-col gap-5">

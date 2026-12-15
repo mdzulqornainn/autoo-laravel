@@ -1,6 +1,6 @@
 <x-app-layout title="Jenis Servis">
     <section class="mx-auto flex max-w-[1280px] flex-col gap-8 px-page-margin pb-section pt-6">
-        <x-page-header pill="Master data" light="Jenis" bold="Servis"
+        <x-page-header pill="Kelola data" light="Jenis" bold="Servis"
                        desc="Interval hari dipakai untuk menghitung jadwal servis berikutnya pada pengingat.">
             <a href="{{ route('jenis-servis.create') }}" class="btn-primary">+ Tambah Jenis Servis</a>
         </x-page-header>

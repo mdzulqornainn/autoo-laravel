@@ -1,6 +1,6 @@
 {{--
     Kepala halaman: pil + heading 2 baris + deskripsi + tombol aksi (slot).
-    <x-page-header pill="Master data" light="Data" bold="Kendaraan" desc="...">
+    <x-page-header pill="Kelola data" light="Data" bold="Kendaraan" desc="...">
         <a class="btn-primary" ...>+ Tambah</a>
     </x-page-header>
 --}}

@@ -1,6 +1,6 @@
 <x-app-layout title="Kendaraan">
     <section class="mx-auto flex max-w-[1280px] flex-col gap-8 px-page-margin pb-section pt-6">
-        <x-page-header pill="Master data" light="Data" bold="Kendaraan"
+        <x-page-header pill="Kelola data" light="Data" bold="Kendaraan"
                        desc="Daftar motor dan mobil beserta sopir penanggung jawab dan kilometer terakhir.">
             <a href="{{ route('kendaraan.create') }}" class="btn-primary">+ Tambah Kendaraan</a>
         </x-page-header>

@@ -1,7 +1,7 @@
 @php($edit = $bengkel->exists)
 <x-app-layout :title="$edit ? 'Edit Bengkel' : 'Tambah Bengkel'">
     <x-form-layout :action="$edit ? route('bengkel.update', $bengkel) : route('bengkel.store')" :method="$edit ? 'PUT' : 'POST'"
-                   pill="Master data" :light="$edit ? 'Edit' : 'Tambah'" bold="Bengkel"
+                   pill="Kelola data" :light="$edit ? 'Edit' : 'Tambah'" bold="Bengkel"
                    desc="Nomor telepon setiap bengkel harus unik."
                    :back="route('bengkel.index')" back-label="Kembali ke Data Bengkel">
         <div class="flex flex-col gap-5">

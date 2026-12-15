@@ -53,7 +53,7 @@ class AksesRoleTest extends TestCase
         $this->post('/login', ['email' => 'admin@autooto.test', 'password' => 'password'])
             ->assertRedirect('/dashboard');
 
-        $this->get('/dashboard')->assertOk()->assertSee('Master Data')->assertSee('Audit Log');
+        $this->get('/dashboard')->assertOk()->assertSee('Kelola Data')->assertSee('Audit Log');
     }
 
     public function test_akun_nonaktif_tidak_bisa_login(): void
@@ -66,7 +66,7 @@ class AksesRoleTest extends TestCase
     public function test_sopir_tidak_melihat_menu_admin(): void
     {
         $this->actingAs($this->budi())->get('/dashboard')
-            ->assertOk()->assertDontSee('Master Data')->assertDontSee('Audit Log');
+            ->assertOk()->assertDontSee('Kelola Data')->assertDontSee('Audit Log');
     }
 
     public function test_sopir_ditolak_di_halaman_admin(): void

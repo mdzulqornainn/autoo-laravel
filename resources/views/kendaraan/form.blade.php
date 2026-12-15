@@ -1,7 +1,7 @@
 @php($edit = $kendaraan->exists)
 <x-app-layout :title="$edit ? 'Edit Kendaraan' : 'Tambah Kendaraan'">
     <x-form-layout :action="$edit ? route('kendaraan.update', $kendaraan) : route('kendaraan.store')" :method="$edit ? 'PUT' : 'POST'"
-                   pill="Master data" :light="$edit ? 'Edit' : 'Tambah'" bold="Kendaraan"
+                   pill="Kelola data" :light="$edit ? 'Edit' : 'Tambah'" bold="Kendaraan"
                    desc="Plat nomor harus unik. Kilometer terakhir diperbarui otomatis oleh trigger setiap ada servis baru."
                    :back="route('kendaraan.index')" back-label="Kembali ke Data Kendaraan">
 

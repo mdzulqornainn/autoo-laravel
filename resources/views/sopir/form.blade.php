@@ -1,7 +1,7 @@
 @php($edit = $sopir->exists)
 <x-app-layout :title="$edit ? 'Edit Sopir' : 'Tambah Sopir'">
     <x-form-layout :action="$edit ? route('sopir.update', $sopir) : route('sopir.store')" :method="$edit ? 'PUT' : 'POST'"
-                   pill="Master data" :light="$edit ? 'Edit' : 'Tambah'" bold="Akun Sopir"
+                   pill="Kelola data" :light="$edit ? 'Edit' : 'Tambah'" bold="Akun Sopir"
                    desc="Email harus unik. Saat edit, kosongkan password bila tidak ingin menggantinya."
                    :back="route('sopir.index')" back-label="Kembali ke Akun Sopir">
         <div class="flex flex-col gap-5">

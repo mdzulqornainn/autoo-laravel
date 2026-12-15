@@ -28,12 +28,12 @@
             <x-nav-link :href="route('servis.index')" :active="request()->routeIs('servis.*')">Servis</x-nav-link>
 
             @if ($user->isAdmin())
-                {{-- Dropdown master data (Alpine.js) --}}
+                {{-- Dropdown Kelola Data (Alpine.js) --}}
                 <div x-data="{ open: false }" class="relative" @click.outside="open = false">
                     <button type="button" @click="open = !open"
                         class="inline-flex items-center gap-1 border-b-2 pb-1 font-label text-label-lg transition-colors duration-state-change
                         {{ request()->routeIs('kendaraan.*', 'bengkel.*', 'jenis-servis.*', 'suku-cadang.*', 'sopir.*') ? 'border-primary text-ink' : 'border-transparent text-muted hover:text-ink' }}">
-                        Master Data
+                        Kelola Data
                         <span class="material-symbols-outlined text-[18px]">expand_more</span>
                     </button>
                     <div x-show="open" x-transition.origin.top x-cloak

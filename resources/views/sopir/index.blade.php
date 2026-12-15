@@ -1,6 +1,6 @@
 <x-app-layout title="Akun Sopir">
     <section class="mx-auto flex max-w-[1280px] flex-col gap-8 px-page-margin pb-section pt-6">
-        <x-page-header pill="Master data" light="Akun" bold="Sopir"
+        <x-page-header pill="Kelola data" light="Akun" bold="Sopir"
                        desc="Registrasi publik dimatikan — akun sopir hanya dibuat oleh admin. Akun nonaktif tidak bisa login.">
             <a href="{{ route('sopir.create') }}" class="btn-primary">+ Tambah Sopir</a>
         </x-page-header>

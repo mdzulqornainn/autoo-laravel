@@ -1,6 +1,6 @@
 <x-app-layout title="Bengkel">
     <section class="mx-auto flex max-w-[1280px] flex-col gap-8 px-page-margin pb-section pt-6">
-        <x-page-header pill="Master data" light="Bengkel" bold="Partner"
+        <x-page-header pill="Kelola data" light="Bengkel" bold="Partner"
                        desc="Bengkel yang sudah dipakai di transaksi servis tidak dapat dihapus (FOREIGN KEY ON DELETE RESTRICT).">
             <a href="{{ route('bengkel.create') }}" class="btn-primary">+ Tambah Bengkel</a>
         </x-page-header>

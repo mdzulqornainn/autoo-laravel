@@ -1,7 +1,7 @@
 {{--
     Tata letak form — konversi dari desain "Tambah Servis":
     kolom kiri (5) judul sticky, kolom kanan (7) kartu form putih.
-    <x-form-layout :action="..." method="PUT" pill="Master data" light="Tambah" bold="Bengkel" desc="..." :back="route(...)">
+    <x-form-layout :action="..." method="PUT" pill="Kelola data" light="Tambah" bold="Bengkel" desc="..." :back="route(...)">
         ...field...
     </x-form-layout>
 --}}
